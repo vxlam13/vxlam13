@@ -7,14 +7,11 @@
 </h1>
 
   
-<div id="header" align="center">
-  <img src="https://media1.tenor.com/m/Dkve75OVStQAAAAC/peter-parker-tom-holland.gif" width="400"/>
-  </div>
+<div id="badges" align="center">
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDRwcmtvbjM3dXZnNzQybXlzaXAwYTBhZW9hMGc2NmxwNzJveDkzdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9S8lAbQSF96Vi/giphy.gif" width="400"/>
 
 > that's me
 
-<div id="badges" align="center">
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDRwcmtvbjM3dXZnNzQybXlzaXAwYTBhZW9hMGc2NmxwNzJveDkzdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9S8lAbQSF96Vi/giphy.gif" width="400"/>
 
 <br>
 <br>
